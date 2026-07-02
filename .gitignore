@@ -1,0 +1,32 @@
+# Assignment brief — internal doc, keep out of the public repo
+*.pdf
+
+# Node / frontend
+node_modules/
+dist/
+build/
+.vite/
+*.local
+
+# Python / backend
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Databases (seeded at runtime)
+*.db
+*.sqlite
+*.sqlite3
+
+# Env / secrets
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
