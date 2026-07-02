@@ -8,22 +8,25 @@ Built for the CarDekho "Software Engineer — AI-Native" take-home. Time-boxed t
 
 ---
 
-## Run locally (single command)
+## Run locally (one command)
 
 **Prerequisites:** Node 18+ and Python 3.9+.
 
 ```bash
-npm install      # installs the root runner (concurrently)
-npm run dev      # boots BOTH the API and the web app together
+./start.sh
 ```
+
+That's the whole setup. On first run the script creates a Python virtualenv, installs the
+backend and frontend dependencies, then starts **both** servers together. Press `Ctrl+C` to
+stop them.
 
 - Web app → **http://localhost:5173**
 - API docs (interactive) → **http://localhost:8000/docs**
 
-`npm run dev` uses `concurrently` to start the FastAPI backend and the Vite frontend at once.
-On first run it auto-creates a Python virtualenv and installs backend deps, so there's no
-separate setup step. The Vite dev server proxies `/api` to the backend — no CORS config, no
+The Vite dev server proxies `/api` to the FastAPI backend, so there's no CORS config and no
 hardcoded URLs.
+
+> Prefer npm? `npm install && npm run dev` does the same thing via `concurrently`.
 
 ---
 
